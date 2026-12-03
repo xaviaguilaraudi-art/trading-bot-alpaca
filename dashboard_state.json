@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 11:22",
+  "last_updated": "2026-12-03 15:20",
   "next_run": "2026-10-01",
   "mode": "PAPER",
   "status": "OK",
@@ -8,7 +8,7 @@
     "equity": 478.17,
     "peak_equity": 702.9879676854798,
     "cash": 0.0,
-    "invested": 693.2865076320626
+    "invested": 692.2087440208886
   },
   "sleeves": {
     "core": {
@@ -54,8 +54,8 @@
     "message": "Aquest mes no hi ha marge per retirar res. El compte encara no supera el coixí de seguretat (li falten 51,31 $ per arribar-hi). Deixa-ho créixer sense tocar-ho."
   },
   "performance": {
-    "total_return_pct": 0.3902151562046181,
-    "benchmark_return_pct": -0.03710336184995888,
+    "total_return_pct": 0.38805396701289774,
+    "benchmark_return_pct": -0.04080470514378709,
     "since": "2026-09-28"
   },
   "history": [
@@ -793,6 +793,16 @@
       "date": "2026-12-02 11:22",
       "equity": 693.2865076320626,
       "spy_price": 738.82,
+      "sleeves": {
+        "core": "AGG",
+        "sectors": "AGG",
+        "real_assets": "AGG"
+      }
+    },
+    {
+      "date": "2026-12-03 15:20",
+      "equity": 692.2087440208886,
+      "spy_price": 735.98,
       "sleeves": {
         "core": "AGG",
         "sectors": "AGG",
