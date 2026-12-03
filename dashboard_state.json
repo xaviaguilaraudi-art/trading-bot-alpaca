@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-03 15:20",
-  "next_run": "2026-10-01",
+  "last_updated": "2026-12-03 17:29",
+  "next_run": "2027-01-01",
   "mode": "PAPER",
-  "status": "OK",
-  "halt_reason": null,
+  "status": "HALTED",
+  "halt_reason": "Protecció de risc activada: Pèrdua diària de 30.5% supera el límit de 5.0%. Aturant operativa.",
   "account": {
     "equity": 478.17,
     "peak_equity": 702.9879676854798,
-    "cash": 0.0,
-    "invested": 692.2087440208886
+    "cash": 1.3209669254798087,
+    "invested": 476.8490330745202
   },
   "sleeves": {
     "core": {
       "label": "Accions globals vs bons",
-      "ticker": "EFA",
-      "ticker_label": "Accions de grans empreses internacionals",
-      "capital": 165.81406952125715,
-      "reason": "Accions de grans empreses internacionals ha tingut el millor rendiment recent d'entre les opcions d'aquest àmbit, amb una tendència a l'alça.",
-      "halted": false
+      "ticker": "AGG",
+      "ticker_label": "Bons (actiu refugi, baix risc)",
+      "capital": 181.01865075603996,
+      "reason": "Protecció de risc activada: Pèrdua diària de 30.5% supera el límit de 5.0%. Aturant operativa.",
+      "halted": true
     },
     "sectors": {
       "label": "Rotació de sectors del S&P 500",
-      "ticker": "XLK",
-      "ticker_label": "Sector tecnològic",
-      "capital": 165.77503521602804,
-      "reason": "Sector tecnològic ha tingut el millor rendiment recent d'entre les opcions d'aquest àmbit, amb una tendència a l'alça.",
-      "halted": false
+      "ticker": "AGG",
+      "ticker_label": "Bons (actiu refugi, baix risc)",
+      "capital": 147.3483829595622,
+      "reason": "Protecció de risc activada: Pèrdua diària de 31.1% supera el límit de 5.0%. Aturant operativa.",
+      "halted": true
     },
     "real_assets": {
       "label": "Or i matèries primeres",
-      "ticker": "DBC",
-      "ticker_label": "Cistella de matèries primeres",
-      "capital": 167.10097538296174,
-      "reason": "Cistella de matèries primeres ha tingut el millor rendiment recent d'entre les opcions d'aquest àmbit, amb una tendència a l'alça.",
-      "halted": false
+      "ticker": "AGG",
+      "ticker_label": "Bons (actiu refugi, baix risc)",
+      "capital": 148.48199935891807,
+      "reason": "Protecció de risc activada: Pèrdua diària de 31.9% supera el límit de 5.0%. Aturant operativa.",
+      "halted": true
     }
   },
   "current_holding": {
     "label": "Accions globals vs bons",
-    "ticker": "EFA",
-    "ticker_label": "Accions de grans empreses internacionals",
-    "capital": 165.81406952125715,
-    "reason": "Accions de grans empreses internacionals ha tingut el millor rendiment recent d'entre les opcions d'aquest àmbit, amb una tendència a l'alça.",
-    "halted": false
+    "ticker": "AGG",
+    "ticker_label": "Bons (actiu refugi, baix risc)",
+    "capital": 181.01865075603996,
+    "reason": "Protecció de risc activada: Pèrdua diària de 30.5% supera el límit de 5.0%. Aturant operativa.",
+    "halted": true
   },
   "action_required": {
-    "level": "none",
-    "message": "Cap acció necessària. El sistema ja ha ajustat la cartera sol."
+    "level": "warning",
+    "message": "Un o més àmbits han activat una protecció de risc i s'han mogut a l'actiu segur. No cal que facis res ara mateix — és automàtic."
   },
   "withdrawal": {
     "amount": 0.0,
     "threshold": 550.0,
-    "message": "Aquest mes no hi ha marge per retirar res. El compte encara no supera el coixí de seguretat (li falten 51,31 $ per arribar-hi). Deixa-ho créixer sense tocar-ho."
+    "message": "Aquest mes no hi ha marge per retirar res. El compte encara no supera el coixí de seguretat (li falten 73,15 $ per arribar-hi). Deixa-ho créixer sense tocar-ho."
   },
   "performance": {
-    "total_return_pct": 0.38805396701289774,
-    "benchmark_return_pct": -0.04080470514378709,
+    "total_return_pct": -0.043796834780552074,
+    "benchmark_return_pct": -0.03593688239598525,
     "since": "2026-09-28"
   },
   "history": [
@@ -803,6 +803,16 @@
       "date": "2026-12-03 15:20",
       "equity": 692.2087440208886,
       "spy_price": 735.98,
+      "sleeves": {
+        "core": "AGG",
+        "sectors": "AGG",
+        "real_assets": "AGG"
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 476.8490330745202,
+      "spy_price": 739.7150268554688,
       "sleeves": {
         "core": "AGG",
         "sectors": "AGG",

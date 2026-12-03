@@ -3,13 +3,13 @@
     "equity_peak": 260.3599759175648,
     "day_start_equity": 260.3599759175648,
     "day_start_date": "2026-12-03",
-    "halted": false
+    "halted": true
   },
   "sectors": {
     "equity_peak": 224.4841561172775,
     "day_start_equity": 213.75838743439044,
     "day_start_date": "2026-12-03",
-    "halted": false
+    "halted": true
   },
   "real_assets": {
     "equity_peak": 337.89124288662657,

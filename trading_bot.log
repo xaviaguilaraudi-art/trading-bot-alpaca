@@ -49,3 +49,10 @@
 2026-11-07 19:37:20,118 [INFO] Mercat tancat avui (proper obertura: 2026-11-09 09:30:00-05:00). Es reintentarà el proper dia.
 2026-12-02 13:16:18,482 [INFO] === Iniciant rebalanceig mensual — mode: PAPER ===
 2026-12-02 13:16:18,789 [INFO] Mercat tancat avui (proper obertura: 2026-12-02 09:30:00-05:00). Es reintentarà el proper dia.
+2026-12-03 17:29:22,476 [INFO] === Iniciant rebalanceig mensual — mode: PAPER ===
+2026-12-03 17:29:23,829 [WARNING] [core] CIRCUIT BREAKER al rebalanceig mensual: Pèrdua diària de 30.5% supera el límit de 5.0%. Aturant operativa.
+2026-12-03 17:29:23,829 [WARNING] [sectors] CIRCUIT BREAKER al rebalanceig mensual: Pèrdua diària de 31.1% supera el límit de 5.0%. Aturant operativa.
+2026-12-03 17:29:23,829 [WARNING] [real_assets] CIRCUIT BREAKER al rebalanceig mensual: Pèrdua diària de 31.9% supera el límit de 5.0%. Aturant operativa.
+2026-12-03 17:29:25,886 [INFO] Ordre: buy AGG per $476.84
+2026-12-03 17:29:25,905 [INFO] Dashboard actualitzat: dashboard.html
+2026-12-03 17:29:26,323 [INFO] === Rebalanceig completat ===
