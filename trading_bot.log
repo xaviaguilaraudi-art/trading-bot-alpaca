@@ -56,3 +56,5 @@
 2026-12-03 17:29:25,886 [INFO] Ordre: buy AGG per $476.84
 2026-12-03 17:29:25,905 [INFO] Dashboard actualitzat: dashboard.html
 2026-12-03 17:29:26,323 [INFO] === Rebalanceig completat ===
+2026-12-04 22:44:19,757 [INFO] === Iniciant rebalanceig mensual — mode: PAPER ===
+2026-12-04 22:44:19,757 [INFO] Aquest mes ja s'ha fet el rebalanceig. No cal fer res.
