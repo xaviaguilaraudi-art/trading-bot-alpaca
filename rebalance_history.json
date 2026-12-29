@@ -998,5 +998,15 @@
       "sectors": "AGG",
       "real_assets": "AGG"
     }
+  },
+  {
+    "date": "2026-12-29 20:30",
+    "equity": 536.7536273116286,
+    "spy_price": 736.22,
+    "sleeves": {
+      "core": "AGG",
+      "sectors": "AGG",
+      "real_assets": "AGG"
+    }
   }
 ]

@@ -1,20 +1,20 @@
 {
   "core": {
     "equity_peak": 260.3599759175648,
-    "day_start_equity": 203.6362554470002,
-    "day_start_date": "2026-12-28",
+    "day_start_equity": 203.75928368334797,
+    "day_start_date": "2026-12-29",
     "halted": true
   },
   "sectors": {
     "equity_peak": 224.4841561172775,
-    "day_start_equity": 165.75901337644152,
-    "day_start_date": "2026-12-28",
+    "day_start_equity": 165.85915781795902,
+    "day_start_date": "2026-12-29",
     "halted": true
   },
   "real_assets": {
     "equity_peak": 337.89124288662657,
-    "day_start_equity": 167.0342709132422,
-    "day_start_date": "2026-12-28",
+    "day_start_equity": 167.13518581032173,
+    "day_start_date": "2026-12-29",
     "halted": true
   }
 }

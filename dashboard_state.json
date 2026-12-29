@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-28 23:03",
+  "last_updated": "2026-12-29 20:30",
   "next_run": "2027-01-01",
   "mode": "PAPER",
   "status": "HALTED",
   "halt_reason": "Protecció de risc activada: Pèrdua diària de 30.5% supera el límit de 5.0%. Aturant operativa.",
   "account": {
-    "equity": 479.11,
+    "equity": 478.44,
     "peak_equity": 702.9879676854798,
     "cash": 0.0,
-    "invested": 536.4295397366839
+    "invested": 536.7536273116286
   },
   "sleeves": {
     "core": {
@@ -54,8 +54,8 @@
     "message": "Aquest mes no hi ha marge per retirar res. El compte encara no supera el coixí de seguretat (li falten 73,15 $ per arribar-hi). Deixa-ho créixer sense tocar-ho."
   },
   "performance": {
-    "total_return_pct": 0.07567718132138701,
-    "benchmark_return_pct": -0.03722065794025631,
+    "total_return_pct": 0.07632705904678039,
+    "benchmark_return_pct": -0.0404919155696607,
     "since": "2026-09-28"
   },
   "history": [
@@ -1053,6 +1053,16 @@
       "date": "2026-12-28 23:03",
       "equity": 536.4295397366839,
       "spy_price": 738.73,
+      "sleeves": {
+        "core": "AGG",
+        "sectors": "AGG",
+        "real_assets": "AGG"
+      }
+    },
+    {
+      "date": "2026-12-29 20:30",
+      "equity": 536.7536273116286,
+      "spy_price": 736.22,
       "sleeves": {
         "core": "AGG",
         "sectors": "AGG",
