@@ -1,16 +1,16 @@
 {
   "core": {
-    "capital": 203.91988706192623,
+    "capital": 202.40405729423324,
     "holding": "AGG",
     "holding_price": 95.17749786376953
   },
   "sectors": {
-    "capital": 165.98988825944951,
+    "capital": 164.75600951723888,
     "holding": "AGG",
     "holding_price": 95.17749786376953
   },
   "real_assets": {
-    "capital": 167.26692201902452,
+    "capital": 166.02355050092524,
     "holding": "AGG",
     "holding_price": 95.17749786376953
   }
